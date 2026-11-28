@@ -3,8 +3,8 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "check": "node --check app.js && node --check js/timeline.js && node --check js/templates.js",
-    "format": "prettier --write index.html styles.css app.js js/*.js README.md"
+    "check": "node --check app.js && node --check js/timeline.js && node --check js/templates.js && node --check review.js",
+    "format": "prettier --write index.html *.css *.js js/*.js README.md"
   },
   "devDependencies": {
     "prettier": "3.10.1"

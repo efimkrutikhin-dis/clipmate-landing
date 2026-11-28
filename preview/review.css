@@ -1,0 +1,351 @@
+/* Review tools are isolated from the product layout. */
+.review-root {
+  font-family:
+    SF,
+    -apple-system,
+    BlinkMacSystemFont,
+    sans-serif;
+  color: #f6fff7;
+  font-size: 14px;
+  line-height: 1.45;
+}
+.review-root [hidden] {
+  display: none !important;
+}
+.review-root button,
+.review-root textarea {
+  font: inherit;
+  box-sizing: border-box;
+  letter-spacing: normal;
+}
+.review-root button {
+  min-height: 44px;
+  border: 0;
+  border-radius: 8px;
+  padding: 10px 14px;
+  background: #303a34;
+  color: #f6fff7;
+  cursor: pointer;
+  transition: background 0.16s ease;
+}
+.review-root button:hover {
+  background: #405147;
+}
+.review-root button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+.review-root button:focus-visible,
+.review-root textarea:focus-visible {
+  outline: 3px solid #00e88f;
+  outline-offset: 3px;
+}
+.review-root svg {
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  flex: none;
+}
+.review-root .review-launcher {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 10010;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  border: 1px solid #54655b;
+  background: #19221d;
+}
+.review-toolbar {
+  position: fixed;
+  left: 50%;
+  bottom: 20px;
+  transform: translateX(-50%);
+  z-index: 10020;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px;
+  background: #19221d;
+  border: 1px solid #54655b;
+  border-radius: 14px;
+  width: max-content;
+  max-width: calc(100% - 24px);
+}
+.review-root .review-pick,
+.review-root .review-save {
+  background: #00e88f;
+  color: #062318;
+  font-weight: 600;
+}
+.review-root .review-pick:hover,
+.review-root .review-save:hover {
+  background: #58ffb8;
+}
+.review-root .review-pick[aria-pressed="true"] {
+  background: #f6fff7;
+  color: #062318;
+}
+.review-root .review-close,
+.review-root .review-panel-close {
+  width: 44px;
+  padding: 12px;
+  background: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.review-panel {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  bottom: 100px;
+  z-index: 10015;
+  width: 360px;
+  max-width: calc(100vw - 32px);
+  max-height: 760px;
+  overflow: auto;
+  overscroll-behavior: contain;
+  background: #19221d;
+  border: 1px solid #54655b;
+  border-radius: 16px;
+  padding: 20px;
+  scrollbar-color: #52685b #19221d;
+  scrollbar-width: thin;
+  animation: review-panel-enter 0.18s ease-out both;
+}
+.review-panel-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+.review-panel-heading h2 {
+  font-size: 21px;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  color: #f6fff7;
+  margin: 0;
+  font-weight: 600;
+}
+.review-root .review-help {
+  font-size: 14px;
+  color: #c5d3cb;
+  margin: 0 0 20px;
+}
+.review-root .review-local-note {
+  font-size: 12px;
+  color: #b7c5bd;
+  margin: 12px 0 0;
+}
+.review-form {
+  padding: 0 0 22px;
+  margin: 0 0 20px;
+  border-bottom: 1px solid #52685b;
+}
+.review-root .review-target {
+  font-size: 12px;
+  color: #b7c5bd;
+  margin: 0 0 16px;
+  overflow-wrap: anywhere;
+}
+.review-root label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+.review-root textarea {
+  width: 100%;
+  resize: vertical;
+  min-height: 110px;
+  background: #0f1712;
+  color: #f6fff7;
+  border: 1px solid #617469;
+  border-radius: 8px;
+  padding: 12px;
+  caret-color: #00e88f;
+}
+.review-root textarea::placeholder {
+  color: #a1b7aa;
+}
+.review-form-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+}
+.review-list {
+  display: grid;
+  gap: 20px;
+}
+.review-root .review-empty {
+  font-size: 14px;
+  color: #c5d3cb;
+  margin: 0 0 16px;
+}
+.review-item {
+  padding-bottom: 16px;
+  border-bottom: 1px solid #3b4e42;
+}
+.review-root .review-locate {
+  display: block;
+  width: 100%;
+  text-align: left;
+  font-size: 12px;
+  color: #b7c5bd;
+  background: transparent;
+  padding: 0;
+  min-height: 32px;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+.review-root .review-locate:hover {
+  color: #00e88f;
+}
+.review-item p {
+  margin: 8px 0;
+  color: #f6fff7;
+  font-size: 15px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.review-item-actions {
+  display: flex;
+  gap: 8px;
+}
+.review-root .review-item-actions button {
+  font-size: 12px;
+  min-height: 36px;
+  padding: 6px 10px;
+  background: transparent;
+  color: #c5d3cb;
+}
+.review-root .review-copy {
+  width: 100%;
+  margin-top: 22px;
+  background: #f6fff7;
+  color: #062318;
+  font-weight: 600;
+}
+.review-root .review-restore {
+  font-size: 12px;
+  text-align: left;
+  background: transparent;
+  color: #c5d3cb;
+}
+.review-root .review-pin {
+  position: fixed;
+  z-index: 10005;
+  transform: translate(-50%, -50%);
+  width: 44px;
+  height: 44px;
+  min-height: 44px;
+  border: 5px solid #19221d;
+  border-radius: 50%;
+  padding: 0;
+  background: #00e88f;
+  color: #062318;
+  font-weight: 700;
+  font-size: 15px;
+  font-variant-numeric: tabular-nums;
+}
+.review-highlight {
+  position: fixed;
+  pointer-events: none;
+  z-index: 10000;
+  border: 2px solid #00e88f;
+  background: #00e88f0b;
+  border-radius: 3px;
+}
+.review-root .review-status {
+  position: fixed;
+  bottom: 94px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 10040;
+  max-width: calc(100% - 32px);
+  width: max-content;
+  margin: 0;
+  background: #f6fff7;
+  color: #062318;
+  border-radius: 10px;
+  padding: 12px 16px;
+  font-size: 13px;
+  text-align: center;
+}
+.review-copy-fallback {
+  position: fixed;
+  z-index: 10050;
+  top: 20px;
+  right: 20px;
+  width: 360px;
+  max-width: calc(100vw - 32px);
+  padding: 20px;
+  border-radius: 16px;
+  border: 1px solid #54655b;
+  background: #19221d;
+}
+.review-copy-fallback button {
+  margin-top: 10px;
+}
+[data-review-picking] body *:not([data-review-ui]):not([data-review-ui] *) {
+  cursor: crosshair !important;
+}
+@keyframes review-panel-enter {
+  from {
+    transform: translateX(12px);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+@media (max-width: 540px) {
+  .review-toolbar {
+    bottom: 12px;
+    gap: 4px;
+    padding: 5px;
+  }
+  .review-root .review-toolbar button {
+    font-size: 12px;
+    padding: 10px;
+  }
+  .review-root .review-toolbar .review-close {
+    width: 36px;
+    padding: 8px;
+  }
+  .review-panel {
+    top: 12px;
+    right: 12px;
+    left: 12px;
+    bottom: 84px;
+    width: auto;
+    max-width: none;
+    padding: 18px;
+  }
+  .review-root .review-status {
+    bottom: 82px;
+    font-size: 12px;
+  }
+  .review-root .review-launcher {
+    right: 12px;
+    bottom: 12px;
+    font-size: 13px;
+  }
+  .review-copy-fallback {
+    right: 12px;
+    top: 12px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .review-panel {
+    animation: none;
+  }
+  .review-root button {
+    transition: none;
+  }
+}

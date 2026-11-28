@@ -3206,3 +3206,14 @@ header .button {
     max-width: none;
   }
 }
+
+/* Keep every account action reachable on narrow phones. */
+@media (max-width: 420px) {
+  header {
+    flex-wrap: wrap;
+  }
+  header nav {
+    width: 100%;
+    justify-content: flex-start;
+  }
+}
