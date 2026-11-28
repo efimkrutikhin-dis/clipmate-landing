@@ -1,0 +1,20 @@
+// Product catalogue: demo frame and subtitle font for each template.
+export const catalogTemplates = [
+  ["Размытие · Montserrat", "blur", "Montserrat"],
+  ["Размытие · Cakra", "blur", "Cakra"],
+  ["Размытие · Stolzl", "blur", "Stolzl"],
+  ["Размытие · MorfinSans", "blur", "MorfinSans"],
+  ["Размытие · DejaVu Sans", "blur", "DejaVu Sans"],
+  ["Трекинг лица · Soyuz Grotesk", "track", "Soyuz Grotesk"],
+  ["Трекинг лица · Montserrat · Капс", "track", "Montserrat"],
+  ["Трекинг лица · Unbounded", "track", "Unbounded"],
+  ["Трекинг лица · Montserrat · Обводка", "track", "Montserrat"],
+  ["Трекинг лица · DejaVu Sans", "track", "DejaVu Sans"],
+  ["Трекинг лица · Evolventa", "track", "Evolventa"],
+  ["Трекинг лица · Lora", "track", "Lora"],
+  ["Трекинг лица · Buyan", "track", "Buyan"],
+  ["Чёрные поля · Unbounded", "black", "Unbounded"],
+  ["Чёрные поля · Playfair Display", "black", "Playfair Display"],
+  ["Чёрные поля · Raydis", "black", "Raydis"],
+  ["Чёрные поля · Mak", "black", "Mak"],
+];
