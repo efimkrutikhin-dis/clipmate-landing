@@ -1,0 +1,18 @@
+{
+  "revision": "2026-11-29-r7",
+  "headerOrder": [
+    "Зарегистрироваться",
+    "Войти",
+    "Тарифы"
+  ],
+  "gapsPx": [
+    20,
+    40
+  ],
+  "checkedWidths": [
+    320,
+    390,
+    1280
+  ],
+  "horizontalOverflow": false
+}
