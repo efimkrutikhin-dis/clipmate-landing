@@ -529,8 +529,20 @@ h2,
     font-size: 17px;
   }
   #selection-title .brand-lockup {
+    display: inline-flex;
+    width: 140px;
+    height: 43.6559px;
+    gap: 6.0215px;
     vertical-align: 0;
     margin-left: 4px;
+  }
+  #selection-title .brand-symbol {
+    width: 33.1207px;
+    height: 27.8735px;
+  }
+  #selection-title .brand-wordmark {
+    width: 101.0248px;
+    height: 18.4761px;
   }
   .selection {
     margin-top: 0;

@@ -1,0 +1,54 @@
+{
+  "revision": "2026-11-29-r5",
+  "heroDurationMs": 2740,
+  "heroChips": {
+    "count": 6,
+    "durationMs": 340,
+    "delaysMs": [
+      700,
+      1040,
+      1380,
+      1720,
+      2060,
+      2400
+    ],
+    "exit": "cursor translates outside viewport; no opacity fade"
+  },
+  "secondSection": {
+    "parts": 4,
+    "durationMs": 1400,
+    "beforeScroll": "ready, not started",
+    "afterScroll": "building, all four parts running",
+    "otherSectionsWithNewBuildParts": 0,
+    "trigger": "one-shot IntersectionObserver"
+  },
+  "logo": {
+    "desktopWidth": 240,
+    "phoneWidth": 140,
+    "phoneBreakpoint": 700
+  },
+  "buttons": {
+    "primary": "#00e88f",
+    "secondaryFill": "rgba(21,23,22,0.1)",
+    "secondaryStroke": "#00e88f",
+    "strokeWidth": 1,
+    "backdropBlurPx": 12,
+    "whiteVariantsOnPage": 0,
+    "removedSettingsLinkPresent": false
+  },
+  "headerFigmaNode": "3181:1373",
+  "latestUIWidthsChecked": [
+    320,
+    1440
+  ],
+  "horizontalOverflow": false,
+  "reducedMotion": {
+    "heroAnimations": 0,
+    "selectionAnimations": 0
+  },
+  "javascriptErrors": [],
+  "motionReview": "ship for recorded bounded scenes at 1000x760; live scroll and responsive layout checked separately",
+  "limitations": [
+    "Physical device FPS and Safari not measured"
+  ]
+}

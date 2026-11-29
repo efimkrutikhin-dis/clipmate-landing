@@ -351,4 +351,32 @@
         "Не удалось сохранить в браузере. Проверьте настройки хранения данных.";
     }
   });
+  // Only the second section gets this scroll-triggered assembly experiment.
+  const selectionScene = document.querySelector(".selection");
+  if (selectionScene && !reducedMotion) {
+    const parts = [
+      ["#selection-title", "0s", "-80vw", "0px", "-3deg"],
+      [".split-heading > p", "0.2s", "80vw", "24px", "2deg"],
+      [".source", "0.5s", "-80vw", "60px", "-2deg"],
+      [".proof-copy", "0.7s", "80vw", "40px", "2deg"],
+    ];
+    for (const [selector, delay, x, y, rotation] of parts) {
+      const part = selectionScene.querySelector(selector);
+      part.classList.add("selection-build-part");
+      part.style.setProperty("--part-delay", delay);
+      part.style.setProperty("--part-entry-x", x);
+      part.style.setProperty("--part-entry-y", y);
+      part.style.setProperty("--part-entry-rotation", rotation);
+    }
+    selectionScene.classList.add("selection-scene-ready");
+    const assemblyObserver = new IntersectionObserver(
+      ([entry]) => {
+        if (!entry.isIntersecting) return;
+        selectionScene.classList.add("selection-scene-building");
+        assemblyObserver.disconnect();
+      },
+      { rootMargin: "0px 0px -12% 0px", threshold: 0 },
+    );
+    assemblyObserver.observe(selectionScene);
+  }
 })();

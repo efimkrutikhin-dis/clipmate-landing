@@ -16,8 +16,8 @@
     <meta name="robots" content="noindex,nofollow" />
     <!-- Рабочий макет. Снять noindex при публикации на основном домене. -->
     <meta name="theme-color" content="#151716" />
-    <link rel="stylesheet" href="styles.css" />
-    <link rel="stylesheet" href="layout.css?v=2026-11-29-r4" />
+    <link rel="stylesheet" href="styles.css?v=2026-11-29-r5-ui" />
+    <link rel="stylesheet" href="layout.css?v=2026-11-29-r5-ui" />
     <link rel="stylesheet" href="review.css" />
   </head>
   <body>
@@ -40,15 +40,13 @@
             aria-hidden="true" /></span
       ></a>
       <nav aria-label="Аккаунт">
-        <a class="button header-secondary" href="https://clipmate.ru/pricing"
+        <a class="button secondary" href="https://clipmate.ru/pricing"
           >Тарифы</a
         >
         <a class="button primary" href="https://app.clipmate.ru/"
           >Зарегистрироваться</a
         >
-        <a class="button header-secondary" href="https://app.clipmate.ru/"
-          >Войти</a
-        >
+        <a class="button secondary" href="https://app.clipmate.ru/">Войти</a>
       </nav>
     </header>
     <main id="main">
@@ -82,20 +80,87 @@
           <div class="hero-features">
             <h2>Наш сервис умеет:</h2>
             <div class="feature-chips">
-              <span>Умная нарезка</span><span>Трекинг лица</span
-              ><span>306 шрифтов</span><span>105 эффектов</span
-              ><span class="template-drag-object"
-                >16 готовых шаблонов<i class="selection-handle tl"></i
-                ><i class="selection-handle tr"></i
-                ><i class="selection-handle bl"></i
-                ><i class="selection-handle br"></i
+              <span class="feature-drag-object"
+                >Умная нарезка<i
+                  class="selection-handle tl"
+                  aria-hidden="true"
+                ></i
+                ><i class="selection-handle tr" aria-hidden="true"></i
+                ><i class="selection-handle bl" aria-hidden="true"></i
+                ><i class="selection-handle br" aria-hidden="true"></i
                 ><img
-                  class="agent-cursor agent-template"
+                  class="agent-cursor feature-cursor"
                   src="assets/cursor-tag.png"
                   alt=""
                   aria-hidden="true"
               /></span>
-              <span>Субтитры</span>
+              <span class="feature-drag-object"
+                >Трекинг лица<i
+                  class="selection-handle tl"
+                  aria-hidden="true"
+                ></i
+                ><i class="selection-handle tr" aria-hidden="true"></i
+                ><i class="selection-handle bl" aria-hidden="true"></i
+                ><i class="selection-handle br" aria-hidden="true"></i
+                ><img
+                  class="agent-cursor feature-cursor"
+                  src="assets/cursor-tag.png"
+                  alt=""
+                  aria-hidden="true"
+              /></span>
+              <span class="feature-drag-object"
+                >306 шрифтов<i
+                  class="selection-handle tl"
+                  aria-hidden="true"
+                ></i
+                ><i class="selection-handle tr" aria-hidden="true"></i
+                ><i class="selection-handle bl" aria-hidden="true"></i
+                ><i class="selection-handle br" aria-hidden="true"></i
+                ><img
+                  class="agent-cursor feature-cursor"
+                  src="assets/cursor-tag.png"
+                  alt=""
+                  aria-hidden="true"
+              /></span>
+              <span class="feature-drag-object"
+                >105 эффектов<i
+                  class="selection-handle tl"
+                  aria-hidden="true"
+                ></i
+                ><i class="selection-handle tr" aria-hidden="true"></i
+                ><i class="selection-handle bl" aria-hidden="true"></i
+                ><i class="selection-handle br" aria-hidden="true"></i
+                ><img
+                  class="agent-cursor feature-cursor"
+                  src="assets/cursor-tag.png"
+                  alt=""
+                  aria-hidden="true"
+              /></span>
+              <span class="feature-drag-object"
+                >16 готовых шаблонов<i
+                  class="selection-handle tl"
+                  aria-hidden="true"
+                ></i
+                ><i class="selection-handle tr" aria-hidden="true"></i
+                ><i class="selection-handle bl" aria-hidden="true"></i
+                ><i class="selection-handle br" aria-hidden="true"></i
+                ><img
+                  class="agent-cursor feature-cursor"
+                  src="assets/cursor-tag.png"
+                  alt=""
+                  aria-hidden="true"
+              /></span>
+              <span class="feature-drag-object"
+                >Субтитры<i class="selection-handle tl" aria-hidden="true"></i
+                ><i class="selection-handle tr" aria-hidden="true"></i
+                ><i class="selection-handle bl" aria-hidden="true"></i
+                ><i class="selection-handle br" aria-hidden="true"></i
+                ><img
+                  class="agent-cursor feature-cursor"
+                  src="assets/cursor-tag.png"
+                  alt=""
+                  aria-hidden="true"
+              /></span>
             </div>
           </div>
         </div>
@@ -804,7 +869,11 @@
           <p>Начните со своей записи и оцените результат.</p>
           <a class="button primary" href="https://app.clipmate.ru/"
             >Зарегистрироваться</a
-          ><a class="gift-login" href="https://app.clipmate.ru/">Войти</a>
+          ><a
+            class="button secondary gift-login"
+            href="https://app.clipmate.ru/"
+            >Войти</a
+          >
         </div>
       </section>
       <section class="workflow section">
@@ -905,7 +974,7 @@
         <div class="final-actions">
           <a class="button primary" href="https://app.clipmate.ru/"
             >Зарегистрироваться</a
-          ><a class="button light" href="https://app.clipmate.ru/">Войти</a>
+          ><a class="button secondary" href="https://app.clipmate.ru/">Войти</a>
         </div>
       </section>
       <footer class="site-footer" id="footer">
@@ -1078,7 +1147,7 @@
         }
       }
     </script>
-    <script src="app.js?v=2026-11-29-r4-2" defer></script>
-    <script src="review.js?v=2026-11-29-r4" defer></script>
+    <script src="app.js?v=2026-11-29-r5-ui" defer></script>
+    <script src="review.js?v=2026-11-29-r5-ui" defer></script>
   </body>
 </html>

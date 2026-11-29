@@ -178,6 +178,7 @@ nav {
   text-align: center;
   text-decoration: none;
   font-weight: 600;
+  border: 1px solid transparent;
   transition: background 0.18s;
 }
 .primary {
@@ -186,13 +187,6 @@ nav {
 }
 .primary:hover {
   background: #58ffb8;
-}
-.light {
-  background: #fff;
-  color: #171b18;
-}
-.light:hover {
-  background: #d9fbe7;
 }
 .skip {
   position: fixed;
@@ -2143,20 +2137,55 @@ p {
   line-height: 1.2;
   white-space: nowrap;
 }
-.feature-chips > .template-drag-object {
+.feature-chips > .feature-drag-object {
+  --feature-delay: 0.7s;
   animation:
-    agent-place-template 3.4s 1.2s cubic-bezier(0.2, 0.75, 0.25, 1) both,
-    template-selection-release 3.4s 1.2s linear both;
+    feature-place 0.34s var(--feature-delay) cubic-bezier(0.2, 0.75, 0.25, 1)
+      both,
+    template-selection-release 0.34s var(--feature-delay) linear both;
   z-index: 3;
 }
-.template-drag-object .selection-handle {
-  animation: template-handles 3.4s 1.2s linear both;
+.feature-drag-object:nth-child(2) {
+  --feature-delay: 1.04s;
 }
-.agent-template {
+.feature-drag-object:nth-child(3) {
+  --feature-delay: 1.38s;
+}
+.feature-drag-object:nth-child(4) {
+  --feature-delay: 1.72s;
+}
+.feature-drag-object:nth-child(5) {
+  --feature-delay: 2.06s;
+}
+.feature-drag-object:nth-child(6) {
+  --feature-delay: 2.4s;
+}
+.feature-drag-object .selection-handle {
+  animation: template-handles 0.34s var(--feature-delay) linear both;
+}
+.feature-cursor {
   top: 9px;
   left: calc(100% + 7px);
   width: 48px;
-  animation: template-cursor 3.4s 1.2s linear both;
+  animation: feature-cursor-exit 0.34s var(--feature-delay) linear both;
+}
+@keyframes feature-place {
+  0% {
+    transform: translate(105vw, 36vh) rotate(15deg);
+  }
+  70%,
+  100% {
+    transform: translate(0, 0) rotate(0);
+  }
+}
+@keyframes feature-cursor-exit {
+  0%,
+  80% {
+    transform: translate(0, 0);
+  }
+  100% {
+    transform: translate(110vw, 40vh);
+  }
 }
 .hero-mosaic {
   position: absolute;
@@ -2382,7 +2411,7 @@ video::-webkit-media-controls {
     padding: 8px 11px;
     border-radius: 9px;
   }
-  .agent-template {
+  .feature-cursor {
     width: 32px;
   }
   .hero-mosaic {
@@ -2433,7 +2462,7 @@ video::-webkit-media-controls {
 }
 @media (prefers-reduced-motion: reduce) {
   .hero-title-object,
-  .template-drag-object {
+  .feature-drag-object {
     transform: none !important;
     border-color: transparent !important;
   }
@@ -2695,9 +2724,9 @@ h3,
   src: url(assets/catalog-font-15.ttf);
   font-display: swap;
 }
-/* Transparent navigation and rounded charcoal surfaces from the podcast reference. */
+/* Header paint and secondary button match the Figma UI Kit. */
 header {
-  background: transparent;
+  background: linear-gradient(180deg, #151716 -23%, #16181700 177.5%);
   border: 0;
   box-shadow: none;
   padding-top: 24px;
@@ -2713,43 +2742,36 @@ header .button {
   padding: 11px 20px;
   font-size: 14px;
 }
-.header-secondary {
-  border: 1px solid #ffffff20;
-  background: #11171455;
-  color: #fff;
+.secondary {
+  border: 1px solid var(--mint);
+  background: #1517161a;
+  color: var(--ink);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
 }
-.header-secondary:hover {
-  background: #29312c;
+.secondary:hover {
+  background: #00e88f1a;
 }
 .hero-features {
   margin-top: 34px;
 }
 .hero-title-object {
   animation:
-    agent-place-title 3.8s cubic-bezier(0.2, 0.8, 0.2, 1) both,
-    selection-release 3.8s linear both;
+    agent-place-title 1.8s cubic-bezier(0.2, 0.8, 0.2, 1) both,
+    selection-release 1.8s linear both;
 }
 .agent-title {
-  animation: title-cursor 3.8s linear both;
+  animation: title-cursor 1.8s linear both;
 }
 .hero-description-object {
   position: relative;
-  animation: agent-place-description 3.7s 0.3s cubic-bezier(0.2, 0.8, 0.2, 1)
+  animation: agent-place-description 1.9s 0.1s cubic-bezier(0.2, 0.8, 0.2, 1)
     both;
 }
 .agent-third {
   left: 2%;
   top: 170px;
-  animation: third-cursor 4.5s linear both;
-}
-.feature-chips > .template-drag-object {
-  animation-duration: 4.5s;
-  animation-delay: 1s;
-}
-.template-drag-object .selection-handle,
-.agent-template {
-  animation-duration: 4.5s;
-  animation-delay: 1s;
+  animation: third-cursor 2s linear both;
 }
 .agent-hero {
   border-radius: 0 0 52px 52px;
@@ -3101,7 +3123,7 @@ header .button {
     min-height: 35px;
     padding: 8px 10px;
   }
-  header nav .header-secondary {
+  header nav .secondary {
     display: inline-flex;
   }
   header .brand-lockup {
@@ -3215,5 +3237,75 @@ header .button {
   header nav {
     width: 100%;
     justify-content: flex-start;
+  }
+}
+
+/* The second section is assembled once when it enters the viewport. */
+.selection-scene-ready {
+  overflow: hidden;
+}
+.selection-scene-ready .selection-build-part {
+  position: relative;
+  animation:
+    selection-part-place 0.7s var(--part-delay) cubic-bezier(0.2, 0.75, 0.25, 1)
+      both,
+    selection-part-release 0.7s var(--part-delay) linear both;
+  animation-play-state: paused;
+  outline: 1px solid transparent;
+  outline-offset: 4px;
+}
+.selection-scene-ready .selection-build-part::after {
+  content: "";
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  width: 38px;
+  height: 38px;
+  background: url(assets/cursor-tag.png) center / contain no-repeat;
+  pointer-events: none;
+  z-index: 5;
+  animation: selection-cursor-exit 0.7s var(--part-delay) linear both;
+  animation-play-state: paused;
+}
+.selection-scene-building .selection-build-part,
+.selection-scene-building .selection-build-part::after {
+  animation-play-state: running;
+}
+@keyframes selection-part-place {
+  from {
+    transform: translate(var(--part-entry-x), var(--part-entry-y))
+      rotate(var(--part-entry-rotation));
+  }
+  72%,
+  to {
+    transform: translate(0, 0) rotate(0);
+  }
+}
+@keyframes selection-part-release {
+  0%,
+  72% {
+    outline-color: #168ff8;
+  }
+  to {
+    outline-color: transparent;
+  }
+}
+@keyframes selection-cursor-exit {
+  0%,
+  76% {
+    transform: translate(0, 0);
+  }
+  to {
+    transform: translate(110vw, -35vh);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .selection-scene-ready .selection-build-part {
+    animation: none !important;
+    transform: none !important;
+    outline-color: transparent;
+  }
+  .selection-scene-ready .selection-build-part::after {
+    display: none;
   }
 }
