@@ -61,3 +61,13 @@ Open Graph, sitemap и robots.txt с адресами реального раз�
 
 Проверка экранов выполнена в Chromium. Проверки жестов на физических iOS/Android
 и проверки Safari остаются за командой перед окончательным запуском.
+
+## Правки 2026-11-29-r3
+
+- В тексте «агент» заменён на «сервис».
+- Удалены «Посмотреть настройки» и три неработающих ссылки из блока технологий.
+- Критерии отбора выделены фирменным зелёным.
+- Стеклянный знак в блоке подарка заменён PNG с прозрачным фоном.
+- Подложка заключительного CTA привязана к группе кнопок; отступы проверены при 320, 390, 768 и 1440 px.
+
+Изображение `assets/gift-glass-transparent.png` получено встроенным редактором изображений: удалён только тёмный фон исходного `gift-glass.png`, сохранены зелёные стеклянные формы и блики. Запрос: «Remove ONLY the dark rectangular background around the sculpture and make it genuinely transparent with a clean alpha channel; preserve the three glass shapes, silhouette, angle, proportions, colors and reflections».

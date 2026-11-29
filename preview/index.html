@@ -17,7 +17,7 @@
     <!-- Рабочий макет. Снять noindex при публикации на основном домене. -->
     <meta name="theme-color" content="#151716" />
     <link rel="stylesheet" href="styles.css" />
-    <link rel="stylesheet" href="layout.css" />
+    <link rel="stylesheet" href="layout.css?v=2026-11-29-r3" />
     <link rel="stylesheet" href="review.css" />
   </head>
   <body>
@@ -435,7 +435,7 @@
           </h2>
           <p>
             Вместо повторного просмотра всего выпуска — подборка моментов на
-            проверку. Агент отберёт фрагменты, а вы уточните границы, поправите
+            проверку. Сервис отберёт фрагменты, а вы уточните границы, поправите
             субтитры и выберете клипы для публикации.
           </p>
         </div>
@@ -510,13 +510,13 @@
           <div class="proof-copy">
             <h3>Сначала — что вырезать.<br />Потом — как оформить.</h3>
             <p>
-              Клипмейт оценивает хук, эмоцию, пользу и законченность мысли.
+              Клипмейт оценивает <span class="selection-criterion">хук</span>,
+              <span class="selection-criterion">эмоцию</span>,
+              <span class="selection-criterion">пользу</span> и
+              <span class="selection-criterion">законченность мысли</span>.
               Начните с проверки отбора на своей записи, а оформление подберите
               под канал.
             </p>
-            <a class="text-link" href="https://app.clipmate.ru/"
-              >Посмотреть настройки <span aria-hidden="true">↗</span></a
-            >
           </div>
         </div>
         <details class="production-note" open>
@@ -673,9 +673,6 @@
               обрезать самое важное. Трекинг лица смещает кадр за говорящим.
               Если нужен общий план, выберите размытие фона или чёрные поля.
             </p>
-            <a class="text-link" href="https://app.clipmate.ru/"
-              >Сравнить кадрирование ↗</a
-            >
           </div>
           <div class="crop-comparison">
             <div>
@@ -726,9 +723,6 @@
               Настройте шрифт, размер и положение текста — от спокойной подписи
               до динамичного караоке.
             </p>
-            <a class="text-link" href="https://app.clipmate.ru/"
-              >Попробовать субтитры ↗</a
-            >
           </div>
           <div class="type-demo">
             <div class="type-demo-toolbar">
@@ -748,9 +742,6 @@
               Соедините цветокоррекцию, переходы и фоновую музыку. Сохраните
               личный шаблон и используйте его для следующих видео своего канала.
             </p>
-            <a class="text-link" href="https://app.clipmate.ru/"
-              >Посмотреть цветокоррекцию ↗</a
-            >
           </div>
           <div class="template-save-demo">
             <div class="template-photo">
@@ -778,7 +769,7 @@
       <section class="gift-section section">
         <div class="gift-photo">
           <img
-            src="assets/gift-glass.png"
+            src="assets/gift-glass-transparent.png"
             alt="Стеклянный знак Клипмейта"
             width="388"
             height="414"
@@ -892,7 +883,7 @@
         <p>
           Добавьте своё видео и посмотрите,<br />какие моменты выберет Клипмейт.
         </p>
-        <div>
+        <div class="final-actions">
           <a class="button primary" href="https://app.clipmate.ru/"
             >Зарегистрироваться</a
           ><a class="button light" href="https://app.clipmate.ru/">Войти</a>
@@ -998,6 +989,6 @@
       </footer>
     </div>
     <script src="app.js" type="module"></script>
-    <script src="review.js" type="module"></script>
+    <script src="review.js?v=2026-11-29-r3" type="module"></script>
   </body>
 </html>

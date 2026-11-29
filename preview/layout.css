@@ -132,19 +132,8 @@ h2,
   font-size: 34px;
   line-height: 1.04;
 }
-.proof-copy .text-link {
-  display: inline-flex;
-  align-items: center;
-  min-height: 44px;
-  padding: 12px 20px;
-  border-radius: 999px;
-  color: #111714;
-  background: #fff;
-  font-size: 14px;
-  text-decoration: none;
-}
-.proof-copy .text-link > span {
-  display: none;
+.selection-criterion {
+  color: var(--mint);
 }
 .examples-grid {
   max-width: var(--content-width);
@@ -175,11 +164,6 @@ h2,
 }
 .tech-row p {
   font-size: 18px;
-}
-.tech-row .text-link {
-  display: inline-block;
-  min-height: 44px;
-  padding-block: 10px;
 }
 .gift-section {
   grid-template-columns: minmax(0, 1.2fr) minmax(0, 1.8fr);
@@ -244,11 +228,20 @@ h2,
   font-size: 16px;
   margin: 14px 0 24px;
 }
-.closing-wrap .final > div {
-  padding: 0;
-  border: 0;
-  background: transparent;
-  box-shadow: none;
+.closing-wrap .final .final-actions {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  width: fit-content;
+  max-width: 100%;
+  margin-inline: auto;
+  padding: 9px;
+  gap: 9px;
+  border: 1px solid #e7ffed26;
+  border-radius: 999px;
+  background: #112b1c54;
+  box-shadow: 0 16px 40px #03100825;
 }
 .closing-wrap .final .button {
   min-height: 44px;
@@ -626,10 +619,6 @@ h2,
   }
   .closing-wrap .final p {
     font-size: 17px;
-  }
-  .closing-wrap .final > div {
-    width: 100%;
-    padding: 0;
   }
   .closing-wrap .final .button {
     font-size: 13px;
