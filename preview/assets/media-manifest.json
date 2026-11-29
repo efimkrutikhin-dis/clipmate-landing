@@ -115,5 +115,44 @@
     "height": 960,
     "sha256": "7a35e8ea67f8dc19c8b294d78a491c760a961800b9552ef838e237c1e0db9ad6",
     "watermark": "removed in upper-left region"
+  },
+  {
+    "id": "-mJs2hm_VAQ",
+    "title": "Неожиданный пекарь на кухне: как бриоши увеличили продажи на 5%",
+    "uploader": "Клипмейт",
+    "source": "https://www.youtube.com/watch?v=-mJs2hm_VAQ",
+    "file": "example--mJs2hm_VAQ.mp4",
+    "poster": "example--mJs2hm_VAQ.jpg",
+    "width": 540,
+    "height": 960,
+    "duration": 32.600816,
+    "sha256": "ac4d9b986cfc0922583c77fdc57471e5f9e2f180013c7d36bd2087f84d2699d3",
+    "watermark": "none in source; no removal or blur applied"
+  },
+  {
+    "id": "IGhwFhr0gs4",
+    "title": "Как добиться партнерства через регулярные отчеты и настойчивость",
+    "uploader": "Клипмейт",
+    "source": "https://www.youtube.com/watch?v=IGhwFhr0gs4",
+    "file": "example-IGhwFhr0gs4.mp4",
+    "poster": "example-IGhwFhr0gs4.jpg",
+    "width": 540,
+    "height": 960,
+    "duration": 46.375,
+    "sha256": "63c13df72a88da59e1db63acd3a47c14bdb8faddf58e3f707b5de31cdae61d75",
+    "watermark": "none in source; no removal or blur applied"
+  },
+  {
+    "id": "dNepayD-QG4",
+    "title": "Как чат «Вип-гости» помогает увеличивать выручку кафе",
+    "uploader": "Клипмейт",
+    "source": "https://www.youtube.com/watch?v=dNepayD-QG4",
+    "file": "example-dNepayD-QG4.mp4",
+    "poster": "example-dNepayD-QG4.jpg",
+    "width": 540,
+    "height": 960,
+    "duration": 33.541667,
+    "sha256": "c19c5c4e30160f819acc15c91e1bb3b23f915f87072f7f168bc525c1a980b781",
+    "watermark": "none in source; no removal or blur applied"
   }
 ]

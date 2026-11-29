@@ -117,8 +117,45 @@ h2,
   margin-top: 0;
 }
 #selection-title .brand-lockup {
+  width: 240px;
+  height: 69.6px;
+  gap: 9.6499px;
   vertical-align: 5px;
   margin-left: 8px;
+}
+#selection-title .brand-symbol {
+  width: 53.0784px;
+  height: 44.6694px;
+}
+#selection-title .brand-wordmark {
+  width: 161.9px;
+  height: 29.6094px;
+}
+.wave-track {
+  cursor: crosshair;
+}
+.wave-selection {
+  pointer-events: none;
+}
+.wave-selection .in-marker,
+.wave-selection .out-marker {
+  border: 0;
+  border-radius: 2px;
+  min-width: 28px;
+  min-height: 26px;
+  padding: 5px;
+  cursor: ew-resize;
+  touch-action: none;
+  pointer-events: auto;
+  z-index: 2;
+}
+.wave-selection button::after {
+  content: "";
+  position: absolute;
+  inset: -8px;
+}
+#wave-playhead {
+  pointer-events: none;
 }
 .selection-proof {
   grid-template-columns: repeat(2, minmax(0, 1fr));

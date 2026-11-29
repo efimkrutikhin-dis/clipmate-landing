@@ -4,6 +4,7 @@
 
 Десктоп: https://www.figma.com/design/XYB3IgQuxiZndLkk9UiDia?node-id=3181-528
 Адаптивы 29.11:
+
 - Планшет 768: https://www.figma.com/design/XYB3IgQuxiZndLkk9UiDia?node-id=3208-528
 - Телефон 390: https://www.figma.com/design/XYB3IgQuxiZndLkk9UiDia?node-id=3209-528
 - Телефон 430: https://www.figma.com/design/XYB3IgQuxiZndLkk9UiDia?node-id=3211-528
@@ -23,7 +24,7 @@
 | Геометрия макета, адаптивы                | `layout.css`              |
 | Исходные анимации и базовые стили         | `styles.css`              |
 | Автопроигрывание, кадрирование и субтитры | `app.js`                  |
-| Дорожка и расшифровка                     | `js/timeline.js`          |
+| Дорожка и расшифровка                     | `app.js`                  |
 | Замечания к макету                        | `review.js`, `review.css` |
 | Медиа и шрифты                            | `assets/`                 |
 
@@ -71,3 +72,15 @@ Open Graph, sitemap и robots.txt с адресами реального раз�
 - Подложка заключительного CTA привязана к группе кнопок; отступы проверены при 320, 390, 768 и 1440 px.
 
 Изображение `assets/gift-glass-transparent.png` получено встроенным редактором изображений: удалён только тёмный фон исходного `gift-glass.png`, сохранены зелёные стеклянные формы и блики. Запрос: «Remove ONLY the dark rectangular background around the sculpture and make it genuinely transparent with a clean alpha channel; preserve the three glass shapes, silhouette, angle, proportions, colors and reflections».
+
+## Правки 2026-11-29-r4
+
+- Логотип в заголовке отбора: XL 240 × 69,6 px из UI Kit, компонент 3198:1220.
+- Instagram: исходный SVG узла 3198:213 из Figma.
+- Приложение собрано в один обычный defer-скрипт. Таймкоды встроены в HTML;
+  сетевой запрос JSON и модульные импорты исключены.
+- IN/OUT можно перетаскивать мышью или касанием и менять стрелками клавиатуры.
+- Три спорных примера заменены публикациями Clipmate без водяных знаков
+  и без фильтра delogo. Обновлены подписи и постеры.
+- Проверка интерфейса выполнена через HTTP в Chromium. Прямое открытие file://
+  не проверено визуально: инструмент браузера запрещает навигацию к локальным файлам.

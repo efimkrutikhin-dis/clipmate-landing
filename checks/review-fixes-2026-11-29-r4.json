@@ -1,0 +1,31 @@
+{
+  "revision": "2026-11-29-r4",
+  "viewports": [
+    320,
+    390,
+    768,
+    1440
+  ],
+  "horizontalOverflow": false,
+  "logoXL": {
+    "figmaNode": "3198:1220",
+    "width": 240,
+    "height": 69.6
+  },
+  "instagramFigmaNode": "3198:213",
+  "timeline": {
+    "waveformBars": 120,
+    "transcriptGroups": 7,
+    "keyboardIN": "6.9 -> 7.0",
+    "pointerDragIN": "7.0 -> 5.8"
+  },
+  "cropComparison": "all three canvas previews visibly render and move",
+  "subtitleAccent": "changes every 650 ms",
+  "videosReplaced": 3,
+  "newVideosWatermark": "none in source; no blur/removal applied",
+  "missingAssets": [],
+  "externalScriptsUseModules": false,
+  "localFileVisualCheck": "not available: browser URL policy blocks file://; module/fetch dependencies removed",
+  "browser": "Chromium via HTTP",
+  "javascriptErrorsOnFinalEntry": 0
+}
