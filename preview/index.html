@@ -2,7 +2,10 @@
 <html lang="ru">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
     <title>
       Клипмейт — автоматическая нарезка видео на клипы для Shorts и Reels
     </title>
@@ -14,6 +17,7 @@
     <!-- Рабочий макет. Снять noindex при публикации на основном домене. -->
     <meta name="theme-color" content="#151716" />
     <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="layout.css" />
     <link rel="stylesheet" href="review.css" />
   </head>
   <body>
@@ -21,18 +25,29 @@
     <header>
       <a href="#" aria-label="Клипмейт — главная"
         ><span class="logo brand-lockup" role="img" aria-label="Клипмейт"
-          ><img src="assets/logo-mark.svg" alt="" aria-hidden="true" /><span
-            >Клипмейт</span
-          ></span
-        ></a
-      >
+          ><img
+            class="brand-symbol"
+            src="assets/brand-symbol.svg"
+            width="33.1207"
+            height="27.8735"
+            alt=""
+            aria-hidden="true" /><img
+            class="brand-wordmark"
+            src="assets/brand-wordmark.svg"
+            width="101.025"
+            height="18.4761"
+            alt=""
+            aria-hidden="true" /></span
+      ></a>
       <nav aria-label="Аккаунт">
         <a class="button header-secondary" href="https://clipmate.ru/pricing"
           >Тарифы</a
-        ><a class="button header-secondary" href="https://app.clipmate.ru/"
-          >Войти</a
-        ><a class="button primary" href="https://app.clipmate.ru/"
+        >
+        <a class="button primary" href="https://app.clipmate.ru/"
           >Зарегистрироваться</a
+        >
+        <a class="button header-secondary" href="https://app.clipmate.ru/"
+          >Войти</a
         >
       </nav>
     </header>
@@ -58,18 +73,17 @@
             />
           </div>
           <p class="hero-description hero-description-object">
-            Агент по монтажу находит моменты,<br class="desktop" />
+            Клипмейт находит моменты,<br class="desktop" />
             держит говорящего в кадре, добавляет<br class="desktop" />
             субтитры, переходы и фоновую музыку.<br class="desktop" />
             Вам остаётся выбрать клипы для публикации.
           </p>
 
           <div class="hero-features">
-            <h2>Наш агент умеет:</h2>
+            <h2>Наш сервис умеет:</h2>
             <div class="feature-chips">
               <span>Умная нарезка</span><span>Трекинг лица</span
-              ><span>Субтитры</span><span>306 шрифтов</span
-              ><span>105 эффектов</span
+              ><span>306 шрифтов</span><span>105 эффектов</span
               ><span class="template-drag-object"
                 >16 готовых шаблонов<i class="selection-handle tl"></i
                 ><i class="selection-handle tr"></i
@@ -81,6 +95,7 @@
                   alt=""
                   aria-hidden="true"
               /></span>
+              <span>Субтитры</span>
             </div>
           </div>
         </div>
@@ -101,8 +116,38 @@
                     disablepictureinpicture
                     disableremoteplayback
                     preload="metadata"
-                    poster="assets/clip-11-clean.jpg"
-                    src="assets/clip-11-clean.mp4"
+                    poster="assets/social-0RPNbnr15i8.jpg"
+                    src="assets/social-0RPNbnr15i8.mp4"
+                    aria-label="Готовый клип Клипмейта"
+                  ></video>
+                </div>
+                <div class="clean-video">
+                  <video
+                    class="loop"
+                    autoplay
+                    muted
+                    loop
+                    playsinline
+                    disablepictureinpicture
+                    disableremoteplayback
+                    preload="metadata"
+                    poster="assets/social-Df2MKrYjis2.jpg"
+                    src="assets/social-Df2MKrYjis2.mp4"
+                    aria-label="Готовый клип Клипмейта"
+                  ></video>
+                </div>
+                <div class="clean-video">
+                  <video
+                    class="loop"
+                    autoplay
+                    muted
+                    loop
+                    playsinline
+                    disablepictureinpicture
+                    disableremoteplayback
+                    preload="metadata"
+                    poster="assets/social-0yJEPrTZgb8.jpg"
+                    src="assets/social-0yJEPrTZgb8.mp4"
                     aria-label="Готовый клип Клипмейта"
                   ></video>
                 </div>
@@ -133,36 +178,6 @@
                     preload="metadata"
                     poster="assets/clip-12-clean.jpg"
                     src="assets/clip-12-clean.mp4"
-                    aria-label="Готовый клип Клипмейта"
-                  ></video>
-                </div>
-                <div class="clean-video">
-                  <video
-                    class="loop"
-                    autoplay
-                    muted
-                    loop
-                    playsinline
-                    disablepictureinpicture
-                    disableremoteplayback
-                    preload="metadata"
-                    poster="assets/clip-5-clean.jpg"
-                    src="assets/clip-5-clean.mp4"
-                    aria-label="Готовый клип Клипмейта"
-                  ></video>
-                </div>
-                <div class="clean-video">
-                  <video
-                    class="loop"
-                    autoplay
-                    muted
-                    loop
-                    playsinline
-                    disablepictureinpicture
-                    disableremoteplayback
-                    preload="metadata"
-                    poster="assets/clip-14-clean.jpg"
-                    src="assets/clip-14-clean.mp4"
                     aria-label="Готовый клип Клипмейта"
                   ></video>
                 </div>
@@ -178,8 +193,38 @@
                     disablepictureinpicture
                     disableremoteplayback
                     preload="metadata"
-                    poster="assets/clip-11-clean.jpg"
-                    src="assets/clip-11-clean.mp4"
+                    poster="assets/social-0RPNbnr15i8.jpg"
+                    src="assets/social-0RPNbnr15i8.mp4"
+                    aria-label="Готовый клип Клипмейта"
+                  ></video>
+                </div>
+                <div class="clean-video">
+                  <video
+                    class="loop"
+                    autoplay
+                    muted
+                    loop
+                    playsinline
+                    disablepictureinpicture
+                    disableremoteplayback
+                    preload="metadata"
+                    poster="assets/social-Df2MKrYjis2.jpg"
+                    src="assets/social-Df2MKrYjis2.mp4"
+                    aria-label="Готовый клип Клипмейта"
+                  ></video>
+                </div>
+                <div class="clean-video">
+                  <video
+                    class="loop"
+                    autoplay
+                    muted
+                    loop
+                    playsinline
+                    disablepictureinpicture
+                    disableremoteplayback
+                    preload="metadata"
+                    poster="assets/social-0yJEPrTZgb8.jpg"
+                    src="assets/social-0yJEPrTZgb8.mp4"
                     aria-label="Готовый клип Клипмейта"
                   ></video>
                 </div>
@@ -210,36 +255,6 @@
                     preload="metadata"
                     poster="assets/clip-12-clean.jpg"
                     src="assets/clip-12-clean.mp4"
-                    aria-label="Готовый клип Клипмейта"
-                  ></video>
-                </div>
-                <div class="clean-video">
-                  <video
-                    class="loop"
-                    autoplay
-                    muted
-                    loop
-                    playsinline
-                    disablepictureinpicture
-                    disableremoteplayback
-                    preload="metadata"
-                    poster="assets/clip-5-clean.jpg"
-                    src="assets/clip-5-clean.mp4"
-                    aria-label="Готовый клип Клипмейта"
-                  ></video>
-                </div>
-                <div class="clean-video">
-                  <video
-                    class="loop"
-                    autoplay
-                    muted
-                    loop
-                    playsinline
-                    disablepictureinpicture
-                    disableremoteplayback
-                    preload="metadata"
-                    poster="assets/clip-14-clean.jpg"
-                    src="assets/clip-14-clean.mp4"
                     aria-label="Готовый клип Клипмейта"
                   ></video>
                 </div>
@@ -259,8 +274,8 @@
                     disablepictureinpicture
                     disableremoteplayback
                     preload="metadata"
-                    poster="assets/clip-1-clean.jpg"
-                    src="assets/clip-1-clean.mp4"
+                    poster="assets/social-fwO_6pJ6lkA.jpg"
+                    src="assets/social-fwO_6pJ6lkA.mp4"
                     aria-label="Готовый клип Клипмейта"
                   ></video>
                 </div>
@@ -274,8 +289,23 @@
                     disablepictureinpicture
                     disableremoteplayback
                     preload="metadata"
-                    poster="assets/clip-7-clean.jpg"
-                    src="assets/clip-7-clean.mp4"
+                    poster="assets/clip-5-clean.jpg"
+                    src="assets/clip-5-clean.mp4"
+                    aria-label="Готовый клип Клипмейта"
+                  ></video>
+                </div>
+                <div class="clean-video">
+                  <video
+                    class="loop"
+                    autoplay
+                    muted
+                    loop
+                    playsinline
+                    disablepictureinpicture
+                    disableremoteplayback
+                    preload="metadata"
+                    poster="assets/clip-11-clean.jpg"
+                    src="assets/clip-11-clean.mp4"
                     aria-label="Готовый клип Клипмейта"
                   ></video>
                 </div>
@@ -291,21 +321,6 @@
                     preload="metadata"
                     poster="assets/clip-13-clean.jpg"
                     src="assets/clip-13-clean.mp4"
-                    aria-label="Готовый клип Клипмейта"
-                  ></video>
-                </div>
-                <div class="clean-video">
-                  <video
-                    class="loop"
-                    autoplay
-                    muted
-                    loop
-                    playsinline
-                    disablepictureinpicture
-                    disableremoteplayback
-                    preload="metadata"
-                    poster="assets/clip-9-clean.jpg"
-                    src="assets/clip-9-clean.mp4"
                     aria-label="Готовый клип Клипмейта"
                   ></video>
                 </div>
@@ -321,8 +336,8 @@
                     disablepictureinpicture
                     disableremoteplayback
                     preload="metadata"
-                    poster="assets/clip-1-clean.jpg"
-                    src="assets/clip-1-clean.mp4"
+                    poster="assets/social-fwO_6pJ6lkA.jpg"
+                    src="assets/social-fwO_6pJ6lkA.mp4"
                     aria-label="Готовый клип Клипмейта"
                   ></video>
                 </div>
@@ -336,8 +351,23 @@
                     disablepictureinpicture
                     disableremoteplayback
                     preload="metadata"
-                    poster="assets/clip-7-clean.jpg"
-                    src="assets/clip-7-clean.mp4"
+                    poster="assets/clip-5-clean.jpg"
+                    src="assets/clip-5-clean.mp4"
+                    aria-label="Готовый клип Клипмейта"
+                  ></video>
+                </div>
+                <div class="clean-video">
+                  <video
+                    class="loop"
+                    autoplay
+                    muted
+                    loop
+                    playsinline
+                    disablepictureinpicture
+                    disableremoteplayback
+                    preload="metadata"
+                    poster="assets/clip-11-clean.jpg"
+                    src="assets/clip-11-clean.mp4"
                     aria-label="Готовый клип Клипмейта"
                   ></video>
                 </div>
@@ -353,21 +383,6 @@
                     preload="metadata"
                     poster="assets/clip-13-clean.jpg"
                     src="assets/clip-13-clean.mp4"
-                    aria-label="Готовый клип Клипмейта"
-                  ></video>
-                </div>
-                <div class="clean-video">
-                  <video
-                    class="loop"
-                    autoplay
-                    muted
-                    loop
-                    playsinline
-                    disablepictureinpicture
-                    disableremoteplayback
-                    preload="metadata"
-                    poster="assets/clip-9-clean.jpg"
-                    src="assets/clip-9-clean.mp4"
                     aria-label="Готовый клип Клипмейта"
                   ></video>
                 </div>
@@ -397,8 +412,26 @@
       </div>
       <section class="selection section" aria-labelledby="selection-title">
         <div class="split-heading">
-          <h2 id="selection-title">
-            Поручите агенту<br /><span>час вашей записи.</span>
+          <h2
+            id="selection-title"
+            aria-label="Поручите Клипмейту час вашей записи."
+          >
+            Поручите
+            <span class="logo brand-lockup" role="img" aria-label="Клипмейт"
+              ><img
+                class="brand-symbol"
+                src="assets/brand-symbol.svg"
+                width="33.1207"
+                height="27.8735"
+                alt=""
+                aria-hidden="true" /><img
+                class="brand-wordmark"
+                src="assets/brand-wordmark.svg"
+                width="101.025"
+                height="18.4761"
+                alt=""
+                aria-hidden="true" /></span
+            ><br /><span>час вашей записи.</span>
           </h2>
           <p>
             Вместо повторного просмотра всего выпуска — подборка моментов на
@@ -481,12 +514,12 @@
               Начните с проверки отбора на своей записи, а оформление подберите
               под канал.
             </p>
-            <a class="text-link" href="#playground"
+            <a class="text-link" href="https://app.clipmate.ru/"
               >Посмотреть настройки <span aria-hidden="true">↗</span></a
             >
           </div>
         </div>
-        <details class="production-note">
+        <details class="production-note" open>
           <summary>Место для демонстрации отбора</summary>
           <p>
             Вставить видео: исходная запись → три выбранных Клипмейтом
@@ -517,12 +550,12 @@
                   disablepictureinpicture
                   disableremoteplayback
                   preload="metadata"
-                  poster="assets/clip-1-clean.jpg"
-                  src="assets/clip-1-clean.mp4"
-                  aria-label="Рост IQ — тренировка, а не интеллект"
+                  poster="assets/social-Df-Hba3k2ka.jpg"
+                  src="assets/social-Df-Hba3k2ka.mp4"
+                  aria-label="Три условия успешного бизнеса"
                 ></video>
               </div>
-              <figcaption>Рост IQ — тренировка, а не интеллект</figcaption>
+              <figcaption>Три условия успешного бизнеса</figcaption>
             </figure>
             <figure class="video-pin">
               <div class="clean-video">
@@ -535,12 +568,12 @@
                   disablepictureinpicture
                   disableremoteplayback
                   preload="metadata"
-                  poster="assets/clip-11-clean.jpg"
-                  src="assets/clip-11-clean.mp4"
-                  aria-label="Благодарность за испытания"
+                  poster="assets/social-UXjWpbX6hOA.jpg"
+                  src="assets/social-UXjWpbX6hOA.mp4"
+                  aria-label="Создавать ценность для людей"
                 ></video>
               </div>
-              <figcaption>Благодарность за испытания</figcaption>
+              <figcaption>Создавать ценность для людей</figcaption>
             </figure>
           </div>
           <div class="masonry-column">
@@ -555,12 +588,12 @@
                   disablepictureinpicture
                   disableremoteplayback
                   preload="metadata"
-                  poster="assets/clip-12-clean.jpg"
-                  src="assets/clip-12-clean.mp4"
-                  aria-label="Мечтатели добиваются успеха"
+                  poster="assets/social-Df_fAQMkTma.jpg"
+                  src="assets/social-Df_fAQMkTma.mp4"
+                  aria-label="Зачем спрашивать о планах на детей"
                 ></video>
               </div>
-              <figcaption>Мечтатели добиваются успеха</figcaption>
+              <figcaption>Зачем спрашивать о планах на детей</figcaption>
             </figure>
             <figure class="video-pin">
               <div class="clean-video">
@@ -573,15 +606,33 @@
                   disablepictureinpicture
                   disableremoteplayback
                   preload="metadata"
-                  poster="assets/clip-7-clean.jpg"
-                  src="assets/clip-7-clean.mp4"
-                  aria-label="Почему IQ-тесты зависят от среды"
+                  poster="assets/social-al3oWWE_RlA.jpg"
+                  src="assets/social-al3oWWE_RlA.mp4"
+                  aria-label="Культура и интеллект"
                 ></video>
               </div>
-              <figcaption>Почему IQ-тесты зависят от среды</figcaption>
+              <figcaption>Культура и интеллект</figcaption>
             </figure>
           </div>
           <div class="masonry-column">
+            <figure class="video-pin">
+              <div class="clean-video">
+                <video
+                  class="loop"
+                  autoplay
+                  muted
+                  loop
+                  playsinline
+                  disablepictureinpicture
+                  disableremoteplayback
+                  preload="metadata"
+                  poster="assets/social-wss-wTmIhGY.jpg"
+                  src="assets/social-wss-wTmIhGY.mp4"
+                  aria-label="Почему наш мозг уменьшается"
+                ></video>
+              </div>
+              <figcaption>Почему наш мозг уменьшается</figcaption>
+            </figure>
             <figure class="video-pin">
               <div class="clean-video">
                 <video
@@ -600,24 +651,6 @@
               </div>
               <figcaption>Вера в успех через труд</figcaption>
             </figure>
-            <figure class="video-pin">
-              <div class="clean-video">
-                <video
-                  class="loop"
-                  autoplay
-                  muted
-                  loop
-                  playsinline
-                  disablepictureinpicture
-                  disableremoteplayback
-                  preload="metadata"
-                  poster="assets/clip-9-clean.jpg"
-                  src="assets/clip-9-clean.mp4"
-                  aria-label="Культура упрощается, мозг больше не нужен"
-                ></video>
-              </div>
-              <figcaption>Культура упрощается, мозг больше не нужен</figcaption>
-            </figure>
           </div>
         </div>
         <p class="source-link">
@@ -630,270 +663,6 @@
           >
         </p>
       </section>
-      <section
-        class="play-section section"
-        id="playground"
-        aria-labelledby="play-title"
-      >
-        <div class="split-heading">
-          <h2 id="play-title">Ваш канал.<br /><span>Ваше оформление.</span></h2>
-          <p>
-            Поменяйте настройки и сразу посмотрите результат на примере. Для
-            своих видео — зарегистрируйтесь и продолжите в приложении.
-          </p>
-        </div>
-        <div class="playground">
-          <div class="preview-column">
-            <div class="preview" id="preview">
-              <video
-                id="source"
-                autoplay
-                muted
-                loop
-                playsinline
-                preload="auto"
-                poster="assets/base.jpg"
-                src="assets/base.mp4"
-              ></video
-              ><canvas
-                id="canvas"
-                width="540"
-                height="960"
-                aria-label="Предпросмотр вертикального клипа"
-              ></canvas>
-              <div id="caption" class="caption" aria-hidden="true"></div>
-            </div>
-            <div class="transport">
-              <span class="silent-label">Пример без звука</span
-              ><span id="time">00:00 / 00:12</span
-              ><button id="reset">Сбросить</button>
-            </div>
-            <p class="preview-hint">
-              Один фрагмент — разные варианты оформления.
-            </p>
-            <p id="media-error" role="status" hidden>
-              Видео не загрузилось. Обновите страницу, чтобы попробовать ещё
-              раз.
-            </p>
-          </div>
-          <div class="settings">
-            <div class="preset-heading">
-              <h3>Готовые шаблоны</h3>
-              <span>Соберите свой вариант</span>
-            </div>
-            <div class="preset-strip" aria-label="Примеры готового оформления">
-              <button class="preset" data-preset="clean" aria-pressed="false">
-                <span class="preset-image"><b>ВАШ МОМЕНТ</b></span
-                ><strong>Чистый</strong></button
-              ><button class="preset" data-preset="karaoke" aria-pressed="true">
-                <span class="preset-image"
-                  ><b>ВАШ <em>МОМЕНТ</em></b></span
-                ><strong>Караоке</strong></button
-              ><button class="preset" data-preset="bold" aria-pressed="false">
-                <span class="preset-image"
-                  ><b>ВАШ<br />МОМЕНТ</b></span
-                ><strong>Крупный текст</strong></button
-              ><button class="preset" data-preset="cinema" aria-pressed="false">
-                <span class="preset-image"><b>Ваш момент</b></span
-                ><strong>Кино</strong>
-              </button>
-            </div>
-            <div class="catalog-template-control">
-              <label for="catalog-template">Другие шаблоны из кабинета</label
-              ><select id="catalog-template">
-                <option value="">Выбрать шаблон</option>
-              </select>
-            </div>
-            <div class="manual-heading">
-              <h3>Ручная настройка</h3>
-              <button id="reset-settings">Сбросить</button>
-            </div>
-            <div class="tabs" role="tablist" aria-label="Настройки примера">
-              <button
-                role="tab"
-                id="tab-frame"
-                aria-selected="true"
-                aria-controls="panel-frame"
-                tabindex="0"
-              >
-                Кадр</button
-              ><button
-                role="tab"
-                id="tab-captions"
-                aria-selected="false"
-                aria-controls="panel-captions"
-                tabindex="-1"
-              >
-                Субтитры</button
-              ><button
-                role="tab"
-                id="tab-color"
-                aria-selected="false"
-                aria-controls="panel-color"
-                tabindex="-1"
-              >
-                Цвет
-              </button>
-            </div>
-            <div role="tabpanel" id="panel-frame" aria-labelledby="tab-frame">
-              <h3>Кадрирование</h3>
-              <div class="choices frame-choices" data-setting="frame">
-                <button data-value="track" aria-pressed="true">
-                  <span class="frame-icon track"></span>Трекинг лица</button
-                ><button data-value="blur" aria-pressed="false">
-                  <span class="frame-icon blur"></span>Размытие</button
-                ><button data-value="black" aria-pressed="false">
-                  <span class="frame-icon black"></span>Чёрные поля
-                </button>
-              </div>
-              <p class="control-help" id="frame-description">
-                Кадр следует за положением говорящего в исходной записи.
-              </p>
-              <div class="setting-row">
-                <div>
-                  <label for="dynamics">Приближение на склейках</label>
-                  <p>Добавляет смену крупности внутри фрагмента.</p>
-                </div>
-                <input id="dynamics" type="checkbox" role="switch" />
-              </div>
-              <div class="setting-row">
-                <div>
-                  <label for="transition">Переход на склейке</label>
-                  <p>Сразу увидите эффект в превью.</p>
-                </div>
-                <select id="transition">
-                  <option value="none">Без перехода</option>
-                  <option value="crt">Плёнка CRT</option>
-                  <option value="burn">Прожиг</option>
-                </select>
-              </div>
-            </div>
-            <div
-              role="tabpanel"
-              id="panel-captions"
-              aria-labelledby="tab-captions"
-              hidden
-            >
-              <div class="setting-row">
-                <label for="subtitles">Показывать субтитры</label
-                ><input id="subtitles" type="checkbox" checked role="switch" />
-              </div>
-              <fieldset>
-                <legend>Слов в строке</legend>
-                <div class="choices" data-setting="words">
-                  <button data-value="1" aria-pressed="false">1</button
-                  ><button data-value="2" aria-pressed="true">2</button
-                  ><button data-value="3" aria-pressed="false">3</button
-                  ><button data-value="4" aria-pressed="false">4</button>
-                </div>
-              </fieldset>
-              <fieldset>
-                <legend>Анимация текста</legend>
-                <div class="choices wrap" data-setting="animation">
-                  <button data-value="none" aria-pressed="false">
-                    Без анимации</button
-                  ><button data-value="fade" aria-pressed="false">
-                    Проявление</button
-                  ><button data-value="pop" aria-pressed="false">Всплеск</button
-                  ><button data-value="karaoke" aria-pressed="true">
-                    Караоке</button
-                  ><button data-value="type" aria-pressed="false">
-                    Печатная машинка</button
-                  ><button data-value="jump" aria-pressed="false">Прыжок</button
-                  ><button data-value="blur" aria-pressed="false">
-                    Из размытия</button
-                  ><button data-value="zoom" aria-pressed="false">
-                    Приближение</button
-                  ><button data-value="spacing" aria-pressed="false">
-                    Разрядка
-                  </button>
-                </div>
-              </fieldset>
-              <div class="setting-row">
-                <label for="font">Шрифт субтитров</label
-                ><select id="font">
-                  <option value="SF">SF Pro</option>
-                  <option value="DejaVu Sans">DejaVu Sans</option>
-                  <option value="Montserrat">Montserrat</option>
-                  <option value="Unbounded">Unbounded</option>
-                  <option value="Inter">Inter</option>
-                  <option value="Evolventa">Evolventa</option>
-                  <option value="Cakra">Cakra</option>
-                  <option value="Playfair Display">Playfair Display</option>
-                  <option value="Days One">Days One</option>
-                  <option value="Lora">Lora</option>
-                  <option value="Stolzl">Stolzl</option>
-                  <option value="Raydis">Raydis</option>
-                  <option value="Soyuz Grotesk">Soyuz Grotesk</option>
-                  <option value="Buyan">Buyan</option>
-                  <option value="MorfinSans">MorfinSans</option>
-                  <option value="Mak">Mak</option>
-                  <option value="Onest">Onest</option>
-                </select>
-              </div>
-              <div class="setting-row">
-                <label for="position">Положение</label
-                ><select id="position">
-                  <option value="bottom">Снизу</option>
-                  <option value="middle">По центру</option>
-                  <option value="top">Сверху</option>
-                </select>
-              </div>
-              <label class="range-label" for="size"
-                >Размер текста <output id="size-value">30</output></label
-              ><input id="size" type="range" min="20" max="46" value="30" />
-              <div class="setting-row">
-                <label for="accent">Цвет акцента</label
-                ><input id="accent" type="color" value="#00e88f" />
-              </div>
-              <div class="setting-row">
-                <label for="caps">Заглавные буквы</label
-                ><input id="caps" type="checkbox" checked role="switch" />
-              </div>
-              <div class="setting-row">
-                <label for="backdrop">Подложка под текстом</label
-                ><input id="backdrop" type="checkbox" role="switch" />
-              </div>
-            </div>
-            <div
-              role="tabpanel"
-              id="panel-color"
-              aria-labelledby="tab-color"
-              hidden
-            >
-              <h3>Цветокоррекция</h3>
-              <div class="choices wrap color-choices" data-setting="color">
-                <button data-value="none" aria-pressed="true">
-                  Без фильтра</button
-                ><button data-value="bw" aria-pressed="false">B&amp;W</button
-                ><button data-value="gold" aria-pressed="false">Gold</button
-                ><button data-value="green" aria-pressed="false">
-                  Green Film
-                </button>
-              </div>
-              <label class="range-label" for="intensity"
-                >Интенсивность <output id="intensity-value">100%</output></label
-              ><input
-                id="intensity"
-                type="range"
-                min="0"
-                max="100"
-                value="100"
-              />
-              <p class="control-help">
-                Сравните варианты на одном видео. Цвет меняется в превью;
-                исходный файл остаётся прежним.
-              </p>
-            </div>
-            <div class="play-cta">
-              <a class="button primary" href="https://app.clipmate.ru/"
-                >Теперь попробовать на своём видео</a
-              >
-              <p>Регистрация по почте. Видео добавите в приложении.</p>
-            </div>
-          </div>
-        </div>
-      </section>
       <section class="technology section" aria-labelledby="tech-title">
         <h2 id="tech-title">Что Клипмейт делает<br />с выбранным фрагментом</h2>
         <article class="tech-row">
@@ -904,7 +673,7 @@
               обрезать самое важное. Трекинг лица смещает кадр за говорящим.
               Если нужен общий план, выберите размытие фона или чёрные поля.
             </p>
-            <a class="text-link" href="#playground" data-open-tab="frame"
+            <a class="text-link" href="https://app.clipmate.ru/"
               >Сравнить кадрирование ↗</a
             >
           </div>
@@ -957,7 +726,7 @@
               Настройте шрифт, размер и положение текста — от спокойной подписи
               до динамичного караоке.
             </p>
-            <a class="text-link" href="#playground" data-open-tab="captions"
+            <a class="text-link" href="https://app.clipmate.ru/"
               >Попробовать субтитры ↗</a
             >
           </div>
@@ -979,7 +748,7 @@
               Соедините цветокоррекцию, переходы и фоновую музыку. Сохраните
               личный шаблон и используйте его для следующих видео своего канала.
             </p>
-            <a class="text-link" href="#playground" data-open-tab="color"
+            <a class="text-link" href="https://app.clipmate.ru/"
               >Посмотреть цветокоррекцию ↗</a
             >
           </div>
@@ -1009,15 +778,18 @@
       <section class="gift-section section">
         <div class="gift-photo">
           <img
-            src="assets/card-podcast.jpg"
-            alt="Автор подкаста во время записи"
+            src="assets/gift-glass.png"
+            alt="Стеклянный знак Клипмейта"
+            width="388"
+            height="414"
             loading="lazy"
           />
         </div>
         <div class="gift-copy">
           <h2>
-            <span>20 генераций в подарок</span><br />зарегистрированным
-            пользователям
+            <span>20 генераций в подарок</span><br />зарегистрированным<br
+              class="gift-title-break"
+            />пользователям
           </h2>
           <p>Начните со своей записи и оцените результат.</p>
           <a class="button primary" href="https://app.clipmate.ru/"
@@ -1105,9 +877,10 @@
           <details>
             <summary>Что можно попробовать до регистрации?</summary>
             <p>
-              На этой странице можно менять оформление демонстрационного
-              фрагмента и сразу видеть результат. Чтобы обработать свою запись,
-              зарегистрируйтесь и добавьте видео в приложении.
+              До регистрации можно посмотреть готовые клипы, сравнить
+              кадрирование и попробовать правки границ фрагмента. Чтобы
+              обработать свою запись, зарегистрируйтесь и добавьте видео в
+              приложении.
             </p>
           </details>
         </div>
@@ -1129,10 +902,20 @@
         <div class="footer-main">
           <div class="footer-brand">
             <span class="logo brand-lockup" role="img" aria-label="Клипмейт"
-              ><img src="assets/logo-mark.svg" alt="" aria-hidden="true" /><span
-                >Клипмейт</span
-              ></span
-            >
+              ><img
+                class="brand-symbol"
+                src="assets/brand-symbol.svg"
+                width="33.1207"
+                height="27.8735"
+                alt=""
+                aria-hidden="true" /><img
+                class="brand-wordmark"
+                src="assets/brand-wordmark.svg"
+                width="101.025"
+                height="18.4761"
+                alt=""
+                aria-hidden="true"
+            /></span>
             <nav class="socials" aria-label="Соцсети Клипмейта">
               <a
                 href="https://www.youtube.com/@clipmate_ru"

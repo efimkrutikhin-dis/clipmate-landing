@@ -1,0 +1,21 @@
+# Copy the contents of site/ into /var/www/clipmate before enabling this server.
+server {
+    listen 80;
+    server_name _;
+    root /var/www/clipmate;
+    index index.html;
+    include /etc/nginx/mime.types;
+    charset utf-8;
+
+    location / {
+        try_files $uri $uri/ =404;
+    }
+
+    location ~* \.(mp4|jpg|png|svg|woff2?|ttf|otf)$ {
+        expires 1d;
+    }
+
+    location ~* \.(html|css|js|json)$ {
+        add_header Cache-Control "no-cache";
+    }
+}

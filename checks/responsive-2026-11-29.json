@@ -1,0 +1,29 @@
+{
+  "version": "2026-11-29-r2",
+  "viewports_checked": [
+    320,
+    390,
+    430,
+    768,
+    1440
+  ],
+  "horizontal_overflow": false,
+  "interactive_editor_present": false,
+  "visible_main_sections": 7,
+  "hero_unique_clips": 9,
+  "gallery_unique_clips": 6,
+  "shared_clips_between_blocks": 0,
+  "provided_social_clips_included": 9,
+  "missing_local_assets": [],
+  "broken_local_anchors": [],
+  "original_motion_styles_unchanged": true,
+  "browser": "Chromium; resized viewports, not physical devices",
+  "checks": [
+    "IN/OUT keyboard changes and output sync",
+    "FAQ opens and closes",
+    "save demonstration writes locally",
+    "review toolbar opens and closes",
+    "no JavaScript errors observed",
+    "real social-video frames visually checked before and after watermark removal"
+  ]
+}
