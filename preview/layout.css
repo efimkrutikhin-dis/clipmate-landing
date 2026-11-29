@@ -24,14 +24,14 @@ header {
   height: 18.4761px;
 }
 header nav {
-  gap: 20px;
+  gap: 12px;
 }
 header nav .button {
   flex: none;
   white-space: nowrap;
 }
 header nav .header-pricing {
-  margin-inline-start: 20px;
+  margin-inline-start: 28px;
 }
 header .button,
 .section .button {
@@ -446,7 +446,7 @@ h2,
   }
   header nav {
     display: flex;
-    gap: 20px;
+    gap: 12px;
     width: 100%;
   }
   header .button {
