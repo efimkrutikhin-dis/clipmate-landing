@@ -1,6 +1,6 @@
 // Lightweight review tools for this static preview. Comments stay in this
 // browser until the reviewer copies them into the conversation.
-const reviewVersion = "2026-11-29-r5";
+const reviewVersion = "2026-11-29-r6";
 const storageKey = `clipmate-review:${location.pathname}`;
 const reviewRoot = document.createElement("div");
 reviewRoot.dataset.reviewUi = "true";

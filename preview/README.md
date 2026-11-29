@@ -89,3 +89,5 @@ npm run check
 npm install
 npm run format
 ```
+
+Сборка при прокрутке в r6 распространяется на все секции после Hero; детали и ограничения проверки — в HANDOFF.md.

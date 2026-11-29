@@ -379,4 +379,57 @@
     );
     assemblyObserver.observe(selectionScene);
   }
+
+  // Observe each item's resting layout, so tall mobile sections build on screen.
+  // Only start the transform after intersection; never move an observer target
+  // off screen while it is still waiting to be discovered.
+  if (!reducedMotion) {
+    const assemblyParts = [
+      ...document.querySelectorAll(
+        ".examples .split-heading > *, .examples .video-pin, .examples .source-link, " +
+          ".technology > h2, .tech-row > div, .gift-section > div, " +
+          ".workflow > div, .workflow li, .faq > h2, .faq-list > details, " +
+          ".final > h2, .final > p, .final-actions, " +
+          ".footer-brand, .seo-links, .footer-bottom, .legal-note",
+      ),
+    ];
+    const assemblyObserver = new IntersectionObserver(
+      (entries) => {
+        const visibleParts = entries.filter((entry) => entry.isIntersecting);
+        visibleParts.forEach(({ target: part }, index) => {
+          assemblyObserver.unobserve(part);
+          if (part.contains(document.activeElement)) return;
+          part.style.setProperty("--part-delay", `${Math.min(index, 2) * 0.2}s`);
+          const cursor = document.createElement("span");
+          cursor.className = "assembly-cursor";
+          cursor.setAttribute("aria-hidden", "true");
+          const cursorHost = part.matches("details")
+            ? part.querySelector("summary")
+            : part;
+          cursorHost.append(cursor);
+          part.classList.add("assembly-part-building");
+          const finish = () => {
+            part.classList.remove("assembly-part-building");
+            cursor.remove();
+            part.removeEventListener("animationend", onAnimationEnd);
+            part.removeEventListener("focusin", finish);
+          };
+          const onAnimationEnd = (event) => {
+            if (event.target === part && event.animationName === "selection-part-place")
+              finish();
+          };
+          part.addEventListener("animationend", onAnimationEnd);
+          part.addEventListener("focusin", finish);
+        });
+      },
+      { rootMargin: "0px 0px 8% 0px", threshold: 0 },
+    );
+    assemblyParts.forEach((part, index) => {
+      part.classList.add("assembly-part");
+      part.style.setProperty("--part-entry-x", index % 2 ? "80vw" : "-80vw");
+      part.style.setProperty("--part-entry-y", index % 2 ? "24px" : "40px");
+      part.style.setProperty("--part-entry-rotation", index % 2 ? "2deg" : "-2deg");
+      assemblyObserver.observe(part);
+    });
+  }
 })();

@@ -1,0 +1,35 @@
+{
+  "revision": "2026-11-29-r6",
+  "addedParts": 36,
+  "coverage": {
+    "examples": 9,
+    "technology": 7,
+    "gift": 2,
+    "workflow": 4,
+    "faq": 7,
+    "final": 3,
+    "footer": 4
+  },
+  "durationMs": 700,
+  "maxBatchDelayMs": 400,
+  "oneShot": true,
+  "perItemIntersection": true,
+  "focusFinishesMotion": true,
+  "heroDurationMs": 2740,
+  "selectionDurationMs": 1400,
+  "mobileChecked": "390x739",
+  "mobileOverflow": false,
+  "faqWorks": true,
+  "settledCursors": 0,
+  "javascriptErrors": [],
+  "motionCapture": {
+    "normalMs": 900,
+    "reducedMs": 0,
+    "findings": 0,
+    "review": "ship for bounded gift pair"
+  },
+  "limitations": [
+    "Physical device FPS and Safari not measured",
+    "Capture covers representative gift pair; other sections verified live"
+  ]
+}
